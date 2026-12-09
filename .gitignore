@@ -43,3 +43,4 @@ coverage
 # github and vs code 
 .github
 .vscode
+follow.md
